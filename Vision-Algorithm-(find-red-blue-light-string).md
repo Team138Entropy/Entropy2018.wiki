@@ -8,7 +8,9 @@
 8. Locate the contours
 9. Histogram the contour area and eliminate large and very small contours
 10. Call the line sort function that attempts to locate contours evenly spaced along a line; report the line and eliminate the contours that contributed
-11 repeat until no co-linear contours are left
+11. Repeat until no co-linear contours are left. The result for each line is the start, end point for each line string that has more than 4 lights (bright contours) associated with it.
+12. Attempt to eliminate reflections using a TBD algorithm that analyzes the line geometry
+13. Use endpoints to compute orientation and the bright contour spacing to estimate distance considering the line orientation.
 
-The result is the start, end point for each line string that has more than 4 lights (bright contours) associated with it.
+
 
