@@ -10,5 +10,5 @@
 10. Call the line sort function that attempts to locate contours evenly spaced along a line; report the line and eliminate the contours that contributed
 11 repeat until no co-linear contours are left
 
-The result is the start, end point of each line string that has more than 4 lights (bright contours) associated with it.
+The result is the start, end point for each line string that has more than 4 lights (bright contours) associated with it.
 
