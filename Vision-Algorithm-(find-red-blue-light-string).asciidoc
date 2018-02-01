@@ -5,7 +5,6 @@
 5. Construct a mask from #4 above (255 is of interest and 0 is not of interest) [Done]
 6. Mask (and) the gray scale image img[,,3] and mask [Done]
 7. Threshold the resulting gray scale at the 90'th percentile so only the brightest pixels are left [Done]
-
 7.1 (new) Filter out pixel dirt (resulting in very small contours) [Done]
 8. Locate the contours [Done]
 9. Histogram the contour area and eliminate large and very small contours [Done;Did not appear to help]
