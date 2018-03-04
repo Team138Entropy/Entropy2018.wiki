@@ -1,1 +1,4 @@
-Madddy Clement
+# Hello students and mentors!
+## These are the Material Safety Data Sheets for our chemical materials we use on the team.
+- [WD-40 SDS](https://wd40.com/files/pdf/msds-wd482671453.pdf)
+- [Permatex Threadlocker Red SDS](https://www.permatex.com/wp-content/uploads/tech_docs/sds/01_USA.../27100.pdf)
